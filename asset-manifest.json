@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/apr-contabilidade/static/css/main.f7c9101e.css",
+    "main.js": "/apr-contabilidade/static/js/main.fce6ec86.js",
+    "static/media/logo.png": "/apr-contabilidade/static/media/logo.2208313ff009dc669406.png",
+    "index.html": "/apr-contabilidade/index.html",
+    "main.f7c9101e.css.map": "/apr-contabilidade/static/css/main.f7c9101e.css.map",
+    "main.fce6ec86.js.map": "/apr-contabilidade/static/js/main.fce6ec86.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f7c9101e.css",
+    "static/js/main.fce6ec86.js"
+  ]
+}
