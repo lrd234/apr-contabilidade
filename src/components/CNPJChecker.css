@@ -1,0 +1,91 @@
+/* ======= CNPJ SECTION ======= */
+.cnpj-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(to bottom, #2f2b1888, #111111c5);
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  aspect-ratio: 16 / 9;
+  border: 2px solid #f4c430;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(244, 196, 48, 0.3);
+}
+
+.video-container iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  border: none;
+}
+
+.cnpj-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.cnpj-form input {
+  width: 100%;
+  max-width: 320px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  text-align: center;
+}
+
+.cnpj-form button {
+  padding: 12px 25px;
+  background-color: #f4c430;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cnpj-form button:hover {
+  background-color: #fff;
+  transform: scale(1.05);
+}
+
+.cnpj-result {
+  margin-top: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  text-align: left;
+  box-shadow: 0 0 10px rgba(244, 196, 48, 0.2);
+}
+
+.erro {
+  color: #ff5555;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* ======= RESPONSIVO ======= */
+@media (max-width: 600px) {
+  .cnpj-section {
+    padding: 40px 15px;
+  }
+
+  .video-container {
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .cnpj-form input {
+    width: 90%;
+  }
+}

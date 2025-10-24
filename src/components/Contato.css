@@ -1,0 +1,41 @@
+/* Estilos gerais da seção */
+.contact-section {
+  padding: 40px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  max-width: 7000px;
+  margin: 0 auto;
+}
+
+.contact-section a {
+  color: #0072c6;
+  text-decoration: none;
+}
+
+.contact-section a:hover {
+  text-decoration: underline;
+}
+
+/* Botão flutuante do WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  width: 55px;
+  height: 55px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 1000;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  background-color: #20ba5a;
+}
