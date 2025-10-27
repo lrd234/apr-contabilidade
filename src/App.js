@@ -17,7 +17,8 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
         <Route path="/cnpj-checker" element={<CNPJChecker />} />
-        <Route path="/contact" element={<Contact />} />
+        <Route path="/contact" element={<Contact />} /> 
+        <Route path="*" element={<Hero />} />
       </Routes>
     </Router>
   );
